@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="موقع مقاول نقاشة ودهانات محترف. نقدم أفضل خدمات الدهانات والديكورات العصرية، الجبس بورد، والدهانات الخارجية والداخلية بأعلى جودة وضمان. اطلب عرض سعر مجاني الآن.">
+    <title>مقاول نقاشة وديكورات | دهانات عصرية واحترافية بضمان</title>
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-paint-roller"></i></div>
+                <div class="logo-text">الـذهـبـي<span>للديكور</span></div>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="قائمة التنقل">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#why-us">لماذا نحن</a></li>
+                    <li><a href="#portfolio">معرض الأعمال</a></li>
+                    <li><a href="#services">الخدمات</a></li>
+                    <li><a href="#testimonials">آراء العملاء</a></li>
+                    <li><a href="#quote">اتصل بنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#" class="btn btn-whatsapp whatsapp-link" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> تواصل واتساب
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>نحوّل جدران منزلك إلى <span>تحفة فنية</span> باحترافية وضمان</h1>
+                <p>مؤسسة الدهبي للمقاولات والديكورات الحديثة. خبرة أكثر من 15 عاماً في الدهانات الداخلية والخارجية والجبس بورد بأيدي أمهر الفنيين.</p>
+                <div class="hero-btns">
+                    <a href="#quote" class="btn btn-primary">اطلب عرض سعر مجاني <i class="fa-solid fa-arrow-left"></i></a>
+                    <a href="#portfolio" class="btn btn-secondary" style="border-color: var(--text-light); color: var(--text-light);">شاهد أعمالنا <i class="fa-regular fa-image"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>ليه <span>تختارنا؟</span></h2>
+                <p>نحن لا نقوم بطلاء الجدران فحسب، بل نصنع الجمال والراحة في كل زاوية من منزلك بأعلى معايير الالتزام والجودة.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>15+ سنة خبرة</h3>
+                    <p>خبرة طويلة وعميقة في كافة أنواع الدهانات الكلاسيكية والحديثة وأعمال الديكور المعقدة.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3>ضمان حقيقي على الشغل</h3>
+                    <p>نقدم ضماناً على جودة وثبات الألوان وعدم تقشر الدهانات لفترات طويلة مع استخدام أفضل المواد.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+                    <h3>الالتزام التام بالمواعيد</h3>
+                    <p>ندرك قيمة وقتك، لذا نسلم كافة المشاريع المتفق عليها في الموعد المحدد بدقة بالغة.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+                    <h3>أسعار تنافسية</h3>
+                    <p>نقدم أفضل قيمة مقابل السعر مع تقديم عروض سعر مجانية وتفصيلية تناسب ميزانيتك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>معرض <span>الأعمال المميزة</span></h2>
+                <p>تصفح أحدث مشاريعنا التي قمنا بتنفيذها بدقة وعناية لعملائنا الكرام.</p>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="painting">نقاشة ودهانات</button>
+                <button class="filter-btn" data-filter="decor">ديكورات وجبس بورد</button>
+                <button class="filter-btn" data-filter="exterior">دهانات خارجية</button>
+            </div>
+
+            <!-- Portfolio Items Grid -->
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Will be dynamically loaded or default placeholders will show -->
+            </div>
+
+            <!-- Before/After Slider Section -->
+            <div class="comparison-section">
+                <div class="comparison-title">
+                    <h3>شاهد التغيير الحقيقي (قبل وبعد العمل)</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 5px;">اسحب الشريط في المنتصف يميناً ويساراً لمشاهدة الفرق</p>
+                </div>
+                <div class="comparison-container" id="comparisonContainer">
+                    <div class="comparison-img img-before">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1470&auto=format&fit=crop" alt="الجدار قبل الدهان">
+                        <div class="label-before">قبل</div>
+                    </div>
+                    <div class="comparison-img img-after" id="afterImg">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1470&auto=format&fit=crop" alt="الجدار بعد الدهان والديكور">
+                        <div class="label-after">بعد</div>
+                    </div>
+                    <div class="slider-bar" id="sliderBar">
+                        <div class="slider-button"><i class="fa-solid fa-arrows-left-right"></i></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>خدماتنا <span>الاحترافية</span></h2>
+                <p>نقدم باقة متكاملة من الخدمات التي تغطي جميع احتياجات التشطيب والترميم.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-brush"></i></div>
+                    <h3>دهانات ونقاشة داخلية</h3>
+                    <p>تشطيب الحوائط والأسقف بأحدث صيحات الألوان والدهانات (قطيفة، دهان سادة، تأثيرات رخامية وعصرية).</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-shapes"></i></div>
+                    <h3>ديكورات جبس بورد</h3>
+                    <p>تركيب وتصميم ديكورات جبس بورد للأسقف والحوائط مع شاشات التلفزيون والإضاءة المخفية (سبوت لايت).</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-fill-drip"></i></div>
+                    <h3>دهانات خارجية وفلل</h3>
+                    <p>رشات أمريكية، بروفايل، دهانات واجهات مقاومة للعوامل الجوية والرطوبة بأعلى جودة وثبات للألوان.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>ترميم وعزل الرطوبة</h3>
+                    <p>علاج تشققات الجدران، معالجة الرطوبة والملوحة وإجراء العزل المائي قبل الدهان لضمان عمر أطول.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>ماذا يقول <span>عملاؤنا؟</span></h2>
+                <p>رضا عملائنا هو المحرك الأساسي لنجاحنا وتفوقنا.</p>
+            </div>
+
+            <div class="testimonials-slider-container">
+                <div class="testimonials-slider" id="testimonialsSlider">
+                    <!-- Dynamic Loading -->
+                </div>
+                <div class="slider-dots" id="sliderDots">
+                    <!-- Dynamic Dots -->
+                </div>
+            </div>
+
+            <!-- Client Feedback Submission Form -->
+            <div style="text-align: center; margin-top: 40px;">
+                <button id="openFeedbackBtn" class="btn btn-secondary" style="border-color: var(--accent-color); color: var(--accent-color);">أضف تقييمك الآن كعميل <i class="fa-regular fa-comment-dots"></i></button>
+            </div>
+
+            <div id="feedbackModal" class="lightbox" style="display: none;">
+                <div class="quote-wrapper" style="position: relative; max-width: 500px; width: 90%; margin: auto;">
+                    <span id="closeFeedbackBtn" style="position: absolute; top: 15px; left: 20px; font-size: 1.8rem; cursor: pointer; color: var(--text-dark);">&times;</span>
+                    <h3 style="color: var(--primary-color); margin-bottom: 20px; text-align: center;">شاركنا رأيك وتجربتك</h3>
+                    <form id="clientFeedbackForm" class="quote-form">
+                        <div class="form-group">
+                            <label for="fbName">الاسم الثنائي</label>
+                            <input type="text" id="fbName" placeholder="مثال: أبو أحمد" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="fbRating">التقييم</label>
+                            <select id="fbRating" required>
+                                <option value="5">5 نجوم (ممتاز)</option>
+                                <option value="4">4 نجوم (جيد جداً)</option>
+                                <option value="3">3 نجوم (مقبول)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="fbText">رأيك في الخدمة</label>
+                            <textarea id="fbText" placeholder="اكتب تجربتك مع جودة الشغل والالتزام بالمواعيد..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-paper-plane"></i> إرسال التقييم للمراجعة والنشر</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section id="quote" class="quote-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>اطلب <span>عرض سعر مجاني</span> الآن</h2>
+                <p>املأ البيانات بالأسفل وسنتواصل معك فوراً لتحديد موعد المعاينة المجانية.</p>
+            </div>
+
+            <div class="quote-wrapper">
+                <form class="quote-form" id="quoteForm">
+                    <div class="form-group">
+                        <label for="clientName">الاسم الكريم</label>
+                        <input type="text" id="clientName" placeholder="اكتب اسمك بالكامل" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="clientPhone">رقم الجوال (واتساب)</label>
+                        <input type="tel" id="clientPhone" placeholder="مثال: 05XXXXXXXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="serviceType">نوع الخدمة المطلوبة</label>
+                        <select id="serviceType" required>
+                            <option value="" disabled selected>اختر الخدمة...</option>
+                            <option value="دهانات داخلية ونقاشة">دهانات داخلية ونقاشة</option>
+                            <option value="ديكورات جبس بورد">ديكورات جبس بورد</option>
+                            <option value="دهانات واجهات خارجية">دهانات واجهات خارجية</option>
+                            <option value="علاج الرطوبة والترميم">علاج الرطوبة والترميم</option>
+                            <option value="تشطيب كامل (شقة/فيلا)">تشطيب كامل (شقة/فيلا)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="clientNotes">تفاصيل إضافية (اختياري)</label>
+                        <textarea id="clientNotes" placeholder="اكتب أي ملاحظات أو مساحة المكان المراد تشطيبه..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> إرسال الطلب عبر واتساب</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="logo-text" style="color: var(--text-light);">الـذهـبـي<span>للديكور</span></h4>
+                    <p style="margin-top: 15px;">نحن خيارك الأفضل والآمن لكافة أعمال الدهانات والديكورات العصرية. نجمع بين الخبرة، الضمان والالتزام الكامل.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>اتصل بنا</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <span class="icon"><i class="fa-solid fa-phone"></i></span>
+                            <a href="#" class="phone-link">اضغط للاتصال المباشر</a>
+                        </li>
+                        <li>
+                            <span class="icon"><i class="fa-brands fa-whatsapp"></i></span>
+                            <a href="#" class="whatsapp-link" target="_blank">تواصل عبر واتساب</a>
+                        </li>
+                        <li>
+                            <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
+                            <span id="footerLocation">المملكة العربية السعودية، الرياض وكافة ضواحيها</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>مناطق التغطية والعمل</h4>
+                    <p>نغطي كافة أحياء ومدن المنطقة والمناطق المجاورة لها بالكامل:</p>
+                    <div class="coverage-areas" id="coverageAreas">
+                        <span class="area-badge">شمال الرياض</span>
+                        <span class="area-badge">جنوب الرياض</span>
+                        <span class="area-badge">شرق الرياض</span>
+                        <span class="area-badge">غرب الرياض</span>
+                        <span class="area-badge">الدرعية</span>
+                        <span class="area-badge">الخرج</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2026 الذهبي للديكور | تم التطوير باحترافية</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions -->
+    <a href="#" class="floating-whatsapp whatsapp-link" target="_blank" aria-label="راسلنا على واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" src="" alt="صورة العمل المكبرة">
+    </div>
+
+    <!-- JS Files -->
+    <script src="app.js"></script>
+</body>
+</html>

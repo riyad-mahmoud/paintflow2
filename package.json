@@ -1,0 +1,14 @@
+{
+  "name": "painting-contractor-website",
+  "version": "1.0.0",
+  "description": "موقع تعريفي احترافي لمقاول نقاشة وديكور مع لوحة تحكم مبسطة",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^4.4.9"
+  }
+}

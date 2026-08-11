@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم الاحترافية | الذهبي للديكور</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="admin-body">
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Login Area -->
+    <div id="loginArea" class="login-container">
+        <div style="font-size: 3rem; color: var(--accent-color); margin-bottom: 15px;"><i class="fa-solid fa-user-shield"></i></div>
+        <h1>تسجيل الدخول الآمن</h1>
+        <p>الرجاء إدخال كلمة المرور للتحكم بمحتوى الموقع</p>
+        <form id="loginForm">
+            <div class="quote-form" style="background: none; padding: 0; box-shadow: none;">
+                <div class="form-group">
+                    <input type="password" id="adminPassword" placeholder="كلمة المرور الافتراضية 12345" required style="text-align: center;">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">دخول لوحة التحكم <i class="fa-solid fa-right-to-bracket"></i></button>
+            </div>
+            <p id="loginError" style="color: #ef4444; margin-top: 15px; display: none; font-weight: bold;">كلمة المرور خاطئة!</p>
+        </form>
+    </div>
+
+    <!-- Admin Panel Area (Hidden by default) -->
+    <div id="adminPanelArea" style="display: none;">
+        <!-- Header -->
+        <header class="admin-header">
+            <div class="container">
+                <div class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-paint-roller"></i></div>
+                    <div class="logo-text">لوحة إدارة <span>الذهبي للديكور</span></div>
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <button id="themeToggleBtn" class="btn btn-secondary" style="border-color: var(--text-light); color: var(--text-light); padding: 8px 12px; font-size: 0.9rem;" title="تغيير المظهر">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="index.html" class="btn btn-secondary" style="border-color: var(--text-light); color: var(--text-light); padding: 8px 16px; font-size: 0.9rem;" target="_blank">معاينة الموقع <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <button id="logoutBtn" class="btn btn-danger" style="padding: 8px 16px; font-size: 0.9rem;">خروج <i class="fa-solid fa-right-from-bracket"></i></button>
+                </div>
+            </div>
+        </header>
+
+        <div class="container">
+            <!-- Analytics / Statistics Grid -->
+            <div class="admin-stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-images"></i></div>
+                    <div class="stat-info">
+                        <h3>إجمالي الصور بالمعرض</h3>
+                        <p id="statTotalPhotos">0</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-comments"></i></div>
+                    <div class="stat-info">
+                        <h3>آراء العملاء</h3>
+                        <p id="statTotalReviews">0</p>
+                    </div>
+                </div>
+                <div class="stat-card" style="border-right-color: var(--whatsapp-color);">
+                    <div class="stat-icon" style="background: rgba(37, 211, 102, 0.1); color: var(--whatsapp-color);"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div class="stat-info">
+                        <h3>نقرات تواصل واتساب</h3>
+                        <p id="statTotalRequests">0</p>
+                    </div>
+                </div>
+                <div class="stat-card" style="border-right-color: #3b82f6;">
+                    <div class="stat-icon" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6;"><i class="fa-solid fa-eye"></i></div>
+                    <div class="stat-info">
+                        <h3>إجمالي زيارات الموقع</h3>
+                        <p id="statTotalViews">0</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-grid">
+                <!-- Right Column: Settings & Testimonial Adding -->
+                <div>
+                    <!-- Settings Form -->
+                    <div class="admin-card">
+                        <h2><i class="fa-solid fa-gears"></i> إعدادات التواصل الأساسية</h2>
+                        <form id="settingsForm" class="quote-form" style="background: none; padding: 0; box-shadow: none;">
+                            <div class="form-group">
+                                <label for="settingWhatsapp">رقم الواتساب (بدون أصفار أو رمز +، مثال: 966500000000)</label>
+                                <input type="text" id="settingWhatsapp" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="settingPhone">رقم الاتصال المباشر (يظهر للعميل)</label>
+                                <input type="text" id="settingPhone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="settingLocation">مناطق التغطية والعمل (الفوتر)</label>
+                                <input type="text" id="settingLocation" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">حفظ التعديلات <i class="fa-regular fa-floppy-disk"></i></button>
+                        </form>
+                    </div>
+
+                    <!-- Change Admin Password -->
+                    <div class="admin-card">
+                        <h2><i class="fa-solid fa-key"></i> تغيير كلمة المرور للوحة</h2>
+                        <form id="changePasswordForm" class="quote-form" style="background: none; padding: 0; box-shadow: none;">
+                            <div class="form-group">
+                                <label for="oldPassword">كلمة المرور الحالية</label>
+                                <input type="password" id="oldPassword" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="newPassword">كلمة المرور الجديدة</label>
+                                <input type="password" id="newPassword" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%; background-color: var(--primary-light);">تحديث كلمة المرور <i class="fa-solid fa-rotate"></i></button>
+                        </form>
+                    </div>
+
+                    <!-- Add Testimonial Form -->
+                    <div class="admin-card">
+                        <h2><i class="fa-solid fa-comment-medical"></i> إضافة رأي عميل جديد</h2>
+                        <form id="testimonialForm" class="quote-form" style="background: none; padding: 0; box-shadow: none;">
+                            <div class="form-group">
+                                <label for="testName">اسم العميل ومكانه</label>
+                                <input type="text" id="testName" placeholder="مثال: أبو فهد - الرياض" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="testRating">التقييم (عدد النجوم)</label>
+                                <select id="testRating" required>
+                                    <option value="5">5 نجوم (ممتاز)</option>
+                                    <option value="4">4 نجوم (جيد جداً)</option>
+                                    <option value="3">3 نجوم (مقبول)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="testText">رأي العميل بالتفصيل</label>
+                                <textarea id="testText" placeholder="اكتب ما قاله العميل عن جودة العمل والالتزام..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">إضافة الرأي <i class="fa-solid fa-check"></i></button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Left Column: Portfolio Manager & Review Manager -->
+                <div>
+                    <!-- Add Portfolio Image Form with Drag-and-Drop -->
+                    <div class="admin-card">
+                        <h2><i class="fa-solid fa-circle-plus"></i> إضافة عمل جديد للمعرض</h2>
+                        <form id="portfolioForm" class="quote-form" style="background: none; padding: 0; box-shadow: none;">
+                            <div class="form-group">
+                                <label for="portTitle">عنوان العمل</label>
+                                <input type="text" id="portTitle" placeholder="مثال: تشطيب صالة أو جبس بورد ممر" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="portCategory">قسم العمل</label>
+                                <select id="portCategory" required>
+                                    <option value="painting">نقاشة ودهانات</option>
+                                    <option value="decor">ديكورات وجبس بورد</option>
+                                    <option value="exterior">دهانات خارجية</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="portDesc">وصف قصير (اختياري)</label>
+                                <input type="text" id="portDesc" placeholder="مثال: دهان قطيفة مع إضاءة خافتة">
+                            </div>
+                            
+                            <!-- Drag and Drop Zone -->
+                            <div class="form-group">
+                                <label>صورة العمل</label>
+                                <div class="drag-drop-area" id="dragDropArea">
+                                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                                    <p>اسحب الصورة وأفلتها هنا، أو اضغط للتصفح</p>
+                                    <input type="file" id="portImgFile" accept="image/*" required style="display: none;">
+                                </div>
+                                <img id="filePreview" src="" alt="معاينة الصورة المرفوعة">
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">رفع وإضافة العمل للموقع <i class="fa-solid fa-arrow-up-from-bracket"></i></button>
+                        </form>
+                    </div>
+
+                    <!-- Portfolio Items Management Table -->
+                    <div class="admin-card">
+                        <h2><i class="fa-solid fa-images"></i> إدارة أعمال المعرض</h2>
+                        
+                        <!-- Search and Filter -->
+                        <div class="search-bar-wrapper">
+                            <input type="text" id="portfolioSearch" placeholder="البحث في أعمال المعرض عن طريق الاسم...">
+                            <select id="portfolioFilterSelect" style="max-width: 150px; padding: 5px 10px;">
+                                <option value="all">كل الأقسام</option>
+                                <option value="painting">دهانات ونقاشة</option>
+                                <option value="decor">جبس بورد</option>
+                                <option value="exterior">خارجي</option>
+                            </select>
+                        </div>
+
+                        <div style="overflow-x: auto; max-height: 400px;">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>الصورة</th>
+                                        <th>العنوان</th>
+                                        <th>القسم</th>
+                                        <th>الإجراء</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="adminPortfolioList">
+                                    <!-- Dynamic -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Testimonials Management Table -->
+                    <div class="admin-card">
+                        <h2><i class="fa-solid fa-comments"></i> إدارة آراء العملاء</h2>
+                        <div style="overflow-x: auto; max-height: 300px;">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>العميل</th>
+                                        <th>التقييم</th>
+                                        <th>الإجراء</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="adminTestimonialsList">
+                                    <!-- Dynamic -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin JS Script -->
+    <script src="admin.js"></script>
+</body>
+</html>
